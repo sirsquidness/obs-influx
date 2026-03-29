@@ -1,0 +1,12 @@
+
+influx:
+  address: "127.0.0.1:8086"
+  token: "super secret token here"
+  org: "org"
+  bucket: "bucket"
+
+instances:
+- name: "some_influx_friendly_name"
+  address: 192.168.1.229:4451
+  password: "obs-websockets-password-here"
+  
